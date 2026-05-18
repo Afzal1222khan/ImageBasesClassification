@@ -358,7 +358,7 @@ const Landing = () => {
                   <h3>Project</h3>
                   <p>An AI-powered wildlife monitoring web app built as part of a deep learning project.</p>
                   <a
-                    href="https://github.com/ume2004/Animal-Detection"
+                    href="https://github.com/Afzal1222khan/ImageBasesClassification"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn btn-primary-custom btn-sm mt-2"
